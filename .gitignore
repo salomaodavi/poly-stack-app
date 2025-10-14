@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDEs and editors
+.vscode/
+*.swp
+
+# OS files
+.DS_Store
+
+# Python testing
+.pytest_cache/
+
+# Local env files
+.env
+
+# Database files
+*.db
+
+# Docker
+docker-compose.override.yml
+
+# Logs
+.log
